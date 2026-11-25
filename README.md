@@ -4,8 +4,6 @@ A side-by-side comparison of three open vision-language models on one structured
 
 > *[Detailed food description]. Calories between [lower bound] and [upper bound].*
 
-Built for **MET CS 788** at Boston University.
-
 ## Models compared
 
 | Model | Size | Architecture style | How it's prompted |
